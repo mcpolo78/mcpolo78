@@ -47,14 +47,14 @@ Collecte quotidienne planifiée (24 questions posées à Mistral, Gemini et Llam
 Back-office Next.js, app React Native (Expo) hors ligne pour les techniciens, API GraphQL commune. File d'opérations rejouée sans doublon au retour du réseau, règles métier partagées, audit WCAG 2.2 AA et E2E Playwright dans la CI. API 8,7× plus rapide sous charge après optimisation PostgreSQL.
 `Next.js` `React Native` `GraphQL` `PostgreSQL` `Playwright`
 
-👉 [Démo](https://ronde-app.vercel.app) · [Code](https://github.com/mcpolo78/ronde)
+👉 [Démo](https://ronde-app.vercel.app)
 
 ### Copilote portefeuille : un assistant IA branché sur des données métier par MCP
 
 Un assistant qui interroge un portefeuille de crédits via un serveur **MCP** écrit sans dépendance (JSON-RPC 2.0, HTTP et stdio). Chaque appel d'outil est affiché : aucun chiffre inventé.
 `Angular` `Node.js` `MCP` `Mistral AI`
 
-👉 [Démo](https://portefeuille-ia-demo.vercel.app) · [Code](https://github.com/mcpolo78/portefeuille-ia-demo)
+👉 [Démo](https://portefeuille-ia-demo.vercel.app)
 
 ---
 
@@ -115,7 +115,7 @@ Je travaille en Scrum, avec Git (GitHub, GitLab), revue de code et Claude Code a
 | Projet | Description | Liens |
 |---|---|---|
 | **Granulo** | Devis instantané de granulats livrés sur chantier, cache Redis (React, Express, Prisma) | [Démo](https://devis-granulats-demo.vercel.app) |
-| **Maquette 3D paramétrique** | Simulateur de rénovation énergétique en 3D (Next.js, React Three Fiber) | [Démo](https://argile-demo.vercel.app) · [Code](https://github.com/mcpolo78/argile-demo) |
+| **Maquette 3D paramétrique** | Simulateur de rénovation énergétique en 3D (Next.js, React Three Fiber) | [Démo](https://argile-demo.vercel.app) |
 
 **Projets perso**
 
