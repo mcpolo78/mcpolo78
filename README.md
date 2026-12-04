@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://agent-support.marcchesnel.com">
-    <img src="img/agent-support-it.webp" alt="Agent de support IT : file de tickets, étapes de l'agent, action sensible en attente de validation et banc d'évaluation" width="760">
+    <img src="img/agent-support-it-demo.webp" alt="Démo animée de l'Agent de support IT : en Autopilote, l'agent traite un ticket de mot de passe (action sensible mise en attente de validation) puis résout seul un ticket VPN" width="760">
   </a>
 </p>
 
